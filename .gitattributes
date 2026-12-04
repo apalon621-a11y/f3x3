@@ -1,0 +1,13 @@
+# GitHub (Linguist) считает языки репозитория по файлам.
+# Папки платформ Flutter генерирует сам: там C++, CMake, Swift, Kotlin.
+# Помечаем их как сторонний код, чтобы GitHub показывал проект как Dart.
+android/** linguist-vendored
+ios/** linguist-vendored
+linux/** linguist-vendored
+macos/** linguist-vendored
+windows/** linguist-vendored
+web/** linguist-vendored
+
+# Сгенерированный код тоже не учитываем.
+*.g.dart linguist-generated
+*.gr.dart linguist-generated

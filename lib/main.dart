@@ -1,17 +1,23 @@
 import 'package:flutter/material.dart';
-import 'package:lessons3month/route/auto_router.dart';
+
+import 'pages/notes/notes_page.dart';
 
 void main() {
-  runApp(MainApp());
+  runApp(const MainApp());
 }
 
 class MainApp extends StatelessWidget {
-  MainApp({super.key});
-
-  AutoRouter _router = AutoRouter();
+  const MainApp({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp.router(routerConfig: _router.config());
+    return MaterialApp(
+      title: 'Заметки',
+      theme: ThemeData(
+        colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF6750A4)),
+        useMaterial3: true,
+      ),
+      home: const NotesPage(),
+    );
   }
 }
